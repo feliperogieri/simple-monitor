@@ -1,0 +1,9 @@
+pythonnet
+psutil
+pywin32
+fastapi
+uvicorn[standard]
+pystray
+pillow
+qrcode[pil]
+pyinstaller
