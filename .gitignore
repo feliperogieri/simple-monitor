@@ -12,3 +12,4 @@ historico.db
 bin/lhm/*
 !bin/lhm/.gitkeep
 bin/*.exe
+sensores.txt
