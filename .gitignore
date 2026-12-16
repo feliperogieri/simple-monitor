@@ -9,3 +9,6 @@ historico.db
 *.log
 .vscode/
 .env
+bin/lhm/*
+!bin/lhm/.gitkeep
+bin/*.exe
